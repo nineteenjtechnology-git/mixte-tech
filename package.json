@@ -1,16 +1,21 @@
 {
   "name": "mixte-tech",
+  "version": "1.0.0",
   "private": true,
+  "description": "Plateforme web du concours Mixte-Tech : HTML, CSS et JavaScript natif, Supabase.",
   "type": "module",
   "scripts": {
-    "lint": "eslint web --no-error-on-unmatched-pattern",
-    "format:check": "prettier --check \"web/**/*.{js,css,html}\" --no-error-on-unmatched-pattern",
-    "format": "prettier --write \"web/**/*.{js,css,html}\" --no-error-on-unmatched-pattern"
+    "build": "node scripts/build.mjs",
+    "serve": "node scripts/serve.mjs",
+    "test": "node --test tests/rules.test.mjs tests/db.test.mjs",
+    "test:db": "node tests/db.test.mjs"
   },
   "devDependencies": {
-    "@eslint/js": "^9.0.0",
-    "eslint": "^9.0.0",
-    "globals": "^15.0.0",
-    "prettier": "^3.0.0"
+    "@electric-sql/pglite": "0.3.0",
+    "@fontsource/fredoka": "5.2.5",
+    "@fontsource/nunito": "5.2.5",
+    "@supabase/supabase-js": "2.49.4",
+    "esbuild": "0.25.2",
+    "qrcode-generator": "^1.4.4"
   }
 }

@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "title": "Charte d’égalité",
+  "intro": "Mixte-Tech réunit filles et garçons autour du numérique, quelle que soit leur filière. La charte repose sur cinq principes :",
+  "principles": ["égalité de traitement", "non-discrimination", "mixité", "respect", "responsabilité partagée"],
+  "articles": [
+    { "title": "Objet", "text": "La présente charte fixe les engagements de toute personne qui participe à Mixte-Tech, le concours d’innovation numérique des étudiants d’Abidjan et de ses environs." },
+    { "title": "Égalité de traitement", "text": "Toutes les équipes passent les mêmes épreuves, avec les mêmes règles et le même barème. Aucune personne n’est avantagée ou désavantagée en raison de son genre, de sa filière ou de son établissement." },
+    { "title": "Non-discrimination", "text": "Aucune discrimination n’est tolérée, qu’elle soit fondée sur le genre, l’origine, la religion, le handicap, la situation sociale ou la filière d’études." },
+    { "title": "Mixité", "text": "Chaque équipe compte quatre membres : deux filles et deux garçons. Cette règle est la même pour toutes les équipes et elle est contrôlée par la plateforme." },
+    { "title": "Respect", "text": "Les participantes et participants se traitent avec courtoisie, en ligne comme en présentiel. Les propos ou comportements humiliants, le harcèlement et les menaces sont interdits." },
+    { "title": "Responsabilité partagée", "text": "Chaque membre contribue à son équipe et répond de ses actes. Le test d’entrée se passe seul(e) et sans aide. La fraude, l’usurpation d’identité et les fausses informations peuvent conduire à l’exclusion de l’équipe." },
+    { "title": "Signalement et sanctions", "text": "Toute personne peut signaler un manquement à l’organisation, qui traite le signalement de façon confidentielle. Les sanctions sont graduées, de l’avertissement à l’exclusion." },
+    { "title": "Données personnelles et droit à l’image", "text": "Les données collectées se limitent à ce qui est nécessaire au concours et ne sont accessibles qu’aux personnes habilitées. Vous pouvez demander l’accès à vos données, leur correction ou leur suppression en écrivant à l’organisation. L’autorisation de publier des photos et des vidéos où vous apparaissez est facultative : vous pouvez participer sans la donner." },
+    { "title": "Acceptation", "text": "L’acceptation de la charte est obligatoire pour s’inscrire. Elle est enregistrée avec la date et la version acceptée." }
+  ]
+}
