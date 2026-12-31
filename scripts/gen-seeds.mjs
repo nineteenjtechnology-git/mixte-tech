@@ -26,7 +26,7 @@ on conflict (name) do update set is_eligible = excluded.is_eligible;
 
 -- Universités partenaires validées (3.2). Complétez la liste proposée dans le formulaire depuis l'administration.
 insert into public.institutions (name, short_name, is_partner, is_distance) values
-  ('UVCI', 'UVCI', true, true), ('UPB', 'UPB', true, false), ('IPA', 'IPA', true, false), ('IUIA', 'IUIA', true, false)
+  ('UVCI', 'UVCI', true, true), ('UPB', 'UPB', true, false), ('IIPEA', 'IIPEA', true, false), ('IUIA', 'IUIA', true, false)
 on conflict (name) do update set is_partner = excluded.is_partner, is_distance = excluded.is_distance;
 
 insert into public.editions (name, is_current) values ('Mixte-Tech, première édition', true) on conflict do nothing;

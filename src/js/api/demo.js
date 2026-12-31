@@ -11,7 +11,7 @@ import { DEMO_PASSWORD } from './demo-info.js';
 
 function seed() {
   const t0 = Date.now(); const id = uid;
-  const institutions = [['UVCI', 'UVCI', true, true], ['UPB', 'UPB', true, false], ['IPA', 'IPA', true, false], ['IUIA', 'IUIA', true, false], ['Établissement de démonstration', 'Démo', false, false]]
+  const institutions = [['UVCI', 'UVCI', true, true], ['UPB', 'UPB', true, false], ['IIPEA', 'IIPEA', true, false], ['IUIA', 'IUIA', true, false], ['Établissement de démonstration', 'Démo', false, false]]
     .map(([name, short_name, is_partner, is_distance]) => ({ id: id(), name, short_name, is_partner, is_distance, is_public: null, is_active: true }));
   const localities = ['Abobo', 'Adjamé', 'Anyama', 'Attécoubé', 'Bingerville', 'Cocody', 'Koumassi', 'Marcory', 'Plateau', 'Port-Bouët', 'Songon', 'Treichville', 'Yopougon', 'Dabou', 'Grand-Bassam', 'Jacqueville'].map((name) => ({ id: id(), name, is_eligible: true }));
   const base = { field_of_study: 'Informatique', level: 'L2', locality_id: localities[5].id, is_minor: false };

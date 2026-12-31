@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://mixte-tech.example/calendrier/</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://mixte-tech.example/charte/</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://mixte-tech.example/concours/</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://mixte-tech.example/confidentialite/</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://mixte-tech.example/faq/</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://mixte-tech.example/</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://mixte-tech.example/mentions-legales/</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://mixte-tech.example/participer/</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://mixte-tech.example/reglement/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://mixte-tech.example/calendrier/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://mixte-tech.example/charte/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://mixte-tech.example/concours/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://mixte-tech.example/confidentialite/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://mixte-tech.example/faq/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://mixte-tech.example/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://mixte-tech.example/mentions-legales/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://mixte-tech.example/participer/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://mixte-tech.example/reglement/</loc><lastmod>2026-12-31</lastmod></url>
 </urlset>

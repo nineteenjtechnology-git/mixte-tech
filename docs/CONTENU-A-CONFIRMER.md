@@ -7,7 +7,7 @@ Les textes marqués « version de travail » ont été rédigés à partir des d
 2. **Règlement** (`src/pages/reglement.html`), **confidentialité** et **mentions légales** : relecture par le comité et par un professionnel (loi n° 2013-450 citée par le Plan de sécurité).
 3. **Dates** : ouverture et clôture des inscriptions, test d'entrée, rattrapage, résultats, formation, panels (Paramètres, Activités, `config.js`).
 4. **Coordonnées de l'organisation** (`config.js`, `organizer`) : nom, e-mail, téléphone, WhatsApp, adresse.
-5. **Établissements du formulaire** : seules les 4 universités partenaires (UVCI, UPB, IPA, IUIA) sont préchargées ; la liste complète est à saisir dans Paramètres. Le Plan de tests parle de 14 délégués : nombre de partenaires à confirmer.
+5. **Établissements du formulaire** : seules les 4 universités partenaires (UVCI, UPB, IIPEA, IUIA) sont préchargées ; la liste complète est à saisir dans Paramètres. Le Plan de tests parle de 14 délégués : nombre de partenaires à confirmer.
 6. **Localités** : le dossier annonce 17 localités mais en nomme 16 (13 communes, Dabou, Grand-Bassam, Jacqueville). Les 16 sont chargées ; ajoutez la 17e dans Paramètres.
 7. **Canal de découverte** : liste proposée (prospectus, délégué, réseaux sociaux, ami, enseignant, autre), modifiable dans la table `lookups`.
 8. **Conservation** : justificatifs 6 mois après l'édition (à confirmer) ; durée des profils et des tentatives à décider.
